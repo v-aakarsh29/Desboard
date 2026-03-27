@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landlord Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Dashboard</h2>
+  <ul>
+    <li>Overview</li>
+    <li>Tenants</li>
+    <li>Properties</li>
+  </ul>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+  <div class="header">
+    <h1>Landlord Dashboard</h1>
+  </div>
+
+  <!-- Overview -->
+  <div class="cards">
+    <div class="card">🏠 Properties: <b id="properties">12</b></div>
+    <div class="card">👥 Tenants: <b id="tenants">28</b></div>
+    <div class="card">💰 Pending Rent: ₹<b id="pending">20000</b></div>
+    <div class="card">📊 Occupied: <b id="occupied">10</b> / Vacant: <b id="vacant">2</b></div>
+  </div>
+
+  <!-- Chart + Activity -->
+  <div class="grid-2">
+
+    <div class="card">
+      <h3>Rent Collection</h3>
+      <canvas id="chart"></canvas>
+    </div>
+
+    <div class="activity">
+      <h3>Recent Activity</h3>
+      <ul id="activityList"></ul>
+    </div>
+
+  </div>
+
+  <!-- Tenant Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Unit</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="tenantTable"></tbody>
+  </table>
+
+  <!-- Actions -->
+  <div class="actions">
+    <button onclick="addProperty()">Add Property</button>
+    <button onclick="addTenant()">Add Tenant</button>
+    <button onclick="addMaintenance()">Maintenance Ticket</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
